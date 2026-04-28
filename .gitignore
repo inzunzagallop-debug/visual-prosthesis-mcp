@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+*.pyc
+.env
+.claude/
+*.zip
+.DS_Store
+Thumbs.db
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+terminal_log.*
+render_log_image.py
+71b7cd64-*.png
